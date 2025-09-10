@@ -1,0 +1,69 @@
+
+.home-container {
+  padding: 30px;
+  text-align: center;
+  background-color: #ffffff; /* Beyaz kart görünümü */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin: 50px auto; /* Ortalamak için */
+}
+
+.home-title {
+  color: #2c3e50;
+  font-size: 2.8em;
+  margin-bottom: 20px;
+}
+
+.home-description {
+  color: #555;
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.home-nav-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex; /* Yatayda sırala */
+  justify-content: center;
+  gap: 20px; /* Elemanlar arası boşluk */
+}
+
+.home-nav-item {
+  margin: 0; /* List-item'ların varsayılan marginini kaldır */
+}
+
+.home-nav-link {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #3498db; /* Mavi düğme */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease;
+}
+
+.home-nav-link:hover {
+  background-color: #2980b9; /* Hover rengi */
+}
+
+/* Koyu mod uyarlamaları */
+@media (prefers-color-scheme: dark) {
+  .home-container {
+    background-color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  .home-title {
+    color: #f0f0f0;
+  }
+  .home-description {
+    color: #ccc;
+  }
+  .home-nav-link {
+    background-color: #5fa8da;
+  }
+  .home-nav-link:hover {
+    background-color: #4a91c7;
+  }
+}

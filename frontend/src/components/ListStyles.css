@@ -1,0 +1,305 @@
+/* src/components/ListStyles.css */
+
+.list-container {
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  margin: 20px auto;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.list-title {
+  font-size: 2.5em;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 25px;
+  padding: 8px 15px;
+  background-color: #2ecc71; /* Yeşil link */
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 0.95em;
+  transition: background-color 0.3s ease;
+}
+.back-link:hover {
+  background-color: #27ae60;
+}
+
+.section-title {
+  font-size: 1.5em;
+  color: #34495e;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.form-card {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap; /* Küçük ekranlarda sarmalama */
+  gap: 10px; /* Elemanlar arası boşluk */
+  align-items: center;
+}
+
+.form-card input,
+.form-card select {
+  flex: 1; /* Esnek boyutlandırma */
+  min-width: 150px; /* Minimum genişlik */
+  margin-right: 0; /* Gap ile boşluk ayarlandığı için gerek yok */
+}
+.form-card button {
+  flex-shrink: 0; /* Küçülmesini engelle */
+}
+
+/* Tablo Stilleri */
+.data-table {
+  width: 100%;
+  border-collapse: separate; /* border-spacing için */
+  border-spacing: 0 8px; /* Satırlar arası boşluk */
+  margin-top: 20px;
+  background-color: #fcfcfc;
+  border-radius: 8px;
+  overflow: hidden; /* Köşeleri yuvarlamak için */
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: 12px 15px;
+}
+
+.data-table thead tr {
+  background-color: #eef2f7;
+  color: #333;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.data-table th:first-child { border-top-left-radius: 8px; }
+.data-table th:last-child { border-top-right-radius: 8px; }
+
+
+.data-table tbody tr {
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f0f0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Her satır için hafif gölge */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.data-table tbody tr:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.data-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.data-table td {
+  font-size: 0.95em;
+  color: #444;
+}
+
+.data-table input[type="text"],
+.data-table input[type="email"],
+.data-table select {
+  width: 100%; /* Tablo içindeki inputları genişlet */
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #dcdcdc;
+  font-size: 0.9em;
+}
+
+.actions-cell {
+  white-space: nowrap; /* Butonların aynı satırda kalmasını sağlar */
+  min-width: 150px; /* Minimum genişlik  */
+}
+
+/* Buton Stilleri */
+.btn {
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-right: 5px;
+}
+.btn:last-child {
+    margin-right: 0;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background-color: #3498db;
+}
+.btn-primary:hover {
+  background-color: #2980b9;
+}
+
+.btn-edit {
+  background-color: #f39c12; /* Turuncu */
+}
+.btn-edit:hover {
+  background-color: #e67e22;
+}
+
+.btn-save {
+  background-color: #2ecc71; /* Yeşil */
+}
+.btn-save:hover {
+  background-color: #27ae60;
+}
+
+.btn-delete {
+  background-color: #e74c3c; /* Kırmızı */
+}
+.btn-delete:hover {
+  background-color: #c0392b;
+}
+
+.loading-message,
+.error-message {
+  text-align: center;
+  padding: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.error-message {
+  color: #e74c3c;
+}
+
+.user-link {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+}
+.user-link:hover {
+  text-decoration: underline;
+}
+
+/* Duyarlı Tasarım */
+@media (max-width: 768px) {
+  .list-container {
+    padding: 15px;
+    margin: 10px auto;
+  }
+  .data-table thead {
+    display: none; /* Küçük ekranlarda başlıkları gizle */
+  }
+  .data-table, .data-table tbody, .data-table tr, .data-table td {
+    display: block; /* Hücreleri blok eleman yap */
+    width: 100%;
+  }
+  .data-table tr {
+    margin-bottom: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .data-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+  .data-table td::before {
+    content: attr(data-label); /* data-label kullanarak başlıkları göster */
+    position: absolute;
+    left: 15px;
+    width: calc(50% - 30px);
+    padding-right: 10px;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: bold;
+    color: #555;
+  }
+  .form-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .form-card input,
+  .form-card select,
+  .form-card button {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/* Koyu mod uyarlamaları */
+@media (prefers-color-scheme: dark) {
+  .list-container {
+    background-color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  .list-title, .section-title {
+    color: #f0f0f0;
+  }
+  .back-link {
+    background-color: #3cb86e;
+  }
+  .back-link:hover {
+    background-color: #34a362;
+  }
+  .form-card {
+    background-color: #444;
+    border-color: #555;
+  }
+  .form-card input,
+  .form-card select {
+    background-color: #555;
+    color: #eee;
+    border-color: #777;
+  }
+  .form-card input:focus,
+  .form-card select:focus {
+    border-color: #9a9aff;
+    box-shadow: 0 0 0 2px rgba(154, 154, 255, 0.2);
+  }
+  .data-table {
+    background-color: #444;
+  }
+  .data-table thead tr {
+    background-color: #555;
+    color: #eee;
+  }
+  .data-table tbody tr {
+    background-color: #3d3d3d;
+    border-color: #555;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  .data-table td {
+    color: #ccc;
+  }
+  .data-table input, .data-table select {
+    background-color: #555;
+    color: #eee;
+    border-color: #777;
+  }
+  .data-table td::before {
+    color: #bbb;
+  }
+  .user-link {
+    color: #8bbcdc;
+  }
+  .user-link:hover {
+    color: #6a9cc2;
+  }
+}
