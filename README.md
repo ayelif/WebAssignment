@@ -40,8 +40,8 @@ Projeyi yerel makinenizde kurmak ve çalıştırmak için aşağıdaki adımlar�
 
 1.  **Depoyu Klonlayın:**
     ```bash
-    git clone [SENİN_GİTHUB_DEPO_LİNKİN]
-    cd [proje-adi] # Klonladığınız dizinin adı
+    git clone https://github.com/ayelif/WebAssignment/tree/main
+    cd WebAssignment 
     ```
 
 2.  **Bağımlılıkları Yükleyin:**
